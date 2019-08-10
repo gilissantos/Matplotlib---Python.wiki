@@ -1,1 +1,1 @@
-Welcome to the dataVisualization wiki!
+![](https://i.ytimg.com/vi/j0wvKWb337A/maxresdefault.jpg)
